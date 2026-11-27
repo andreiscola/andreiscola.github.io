@@ -91,8 +91,8 @@ function drawParticles() {
 drawParticles();
 
 /* TYPEWRITER */
-const rolesPT = ['Estudante de ADS', 'Suporte TI N1', 'Dev em formação'];
-const rolesEN = ['ADS Student', 'IT Support N1', 'Developer in training'];
+const rolesPT = ['Analista de Suporte Jr', 'Infraestrutura de TI', 'Estudante de ADS'];
+const rolesEN = ['Jr Support Analyst', 'IT Infrastructure', 'ADS Student'];
 let lang = 'pt';
 let roleIdx = 0;
 let charIdx = 0;
@@ -264,20 +264,4 @@ document.querySelectorAll('.project-links a[aria-label="Demo"]').forEach(link =>
             projectModalBar.style.width = '65%';
         }, 100);
     });
-});
-
-function closeProjectModal () {
-    projectModal.classList.remove('open');
-    setTimeout(() => {
-        projectModalBar.style.width = '0%';
-    }, 300);
-}
-
-projectModalClose.addEventListener('click', closeProjectModal);
-projectModal.addEventListener('click', (e) => {
-    if (e.target === projectModal) closeProjectModal();
-});
-
-document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') closeProjectModal();
 });
